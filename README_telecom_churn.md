@@ -48,35 +48,10 @@ To reduce churn, telecom providers should:
 
 ---
 
-## 📁 Project Structure
-```
-telecom-churn-analysis/
-│
-├── data/                 # Source or cleaned dataset(s)
-├── notebooks/            # Python/EDA notebooks (optional)
-├── visuals/              # Charts used in the report or dashboard
-├── dashboard/            # Power BI / Tableau files
-├── report/               # Polished insights report + PDF
-└── README.md             # Project documentation
-```
-
----
-
-## 📈 Visuals / Dashboard Preview
-(Add screenshots here)
-Example suggestions:
-- Churn by contract type
-- Churn by payment method
-- Monthly charges vs churn
-- Tenure comparison
-
----
-
 ## 🌍 Business Impact Simulation
 If churn is reduced by **3%**:
 - ~210 customers retained
-- Saves approximately **₹X Lakhs/Cr** in annual recurring revenue  
-(*Replace with your calculated number*)
+- Saves approximately **28.32 Billions** in annual recurring revenue  
 
 ---
 
@@ -89,9 +64,9 @@ If churn is reduced by **3%**:
 ---
 
 ## 🙋‍♀️ About the Author
-**Your Name** — Data Analyst  
+**Swarali Patil** — Data Analyst  
 Interested in customer analytics, BI dashboards, and business insights.  
-📫 Reach out: LinkedIn / Email
+📫 Reach out: swaralip35@gmail.com
 
 ---
 
